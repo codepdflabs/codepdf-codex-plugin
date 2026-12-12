@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "codepdf": {
+      "url": "https://codepdf.dev/api/mcp"
+    }
+  }
+}

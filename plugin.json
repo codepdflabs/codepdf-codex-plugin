@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "codepdf",
+  "version": "2.0.0",
+  "description": "Generate multi-page Flexbox PDF templates, runnable standalone code across 23 PDF libraries in 8 runtimes, and zero-knowledge encrypted live PDF preview links via CodePDF MCP.",
+  "author": {
+    "name": "CodePDF",
+    "url": "https://codepdf.dev"
+  },
+  "homepage": "https://codepdf.dev/mcp",
+  "repository": "https://github.com/codepdflabs/codepdf-codex-plugin",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "mcp": "./mcp.json",
+      "skills": "./skills/"
+    }
+  }
+}
